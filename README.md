@@ -40,8 +40,6 @@ https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
 
 - scripts/ : scripts SQL, Hive, Sqoop et HBase
 - screenshots/ : captures d’écran
-- rapport/ : rapport LaTeX et PDF
-- presentation/ : présentation PowerPoint
 
 ---
 
