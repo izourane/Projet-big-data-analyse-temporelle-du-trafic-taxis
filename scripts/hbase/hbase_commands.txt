@@ -1,0 +1,9 @@
+create 'taxi_stats','traffic','revenue','zone'
+
+put 'taxi_stats','2026-01-01_15','traffic:nb_trajets','20865'
+
+put 'taxi_stats', '2026-01-01_15', 'revenue:revenu_moyen', '29.72'
+
+put 'taxi_stats','2026-01-01_15','traffic:distance_moyenne','3.78'
+
+put 'taxi_stats', '2026-01-01_15', 'zone:zone_dominante', '132'
